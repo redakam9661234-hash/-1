@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17191c">
+  <title>بوابة جامعة المعقل الأهلية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="login-shell" id="loginView">
+    <section class="brand-panel" aria-label="نبذة عن الجامعة">
+      <a class="brand" href="https://almaaqal.edu.iq/" target="_blank" rel="noopener" aria-label="جامعة المعقل الأهلية">
+        <span class="university-mark" aria-hidden="true"><span class="mark-ring">مـع</span></span>
+        <span class="brand-copy">
+          <strong>جامعة المعقل الأهلية</strong>
+          <small>AL-MAQAL UNIVERSITY</small>
+        </span>
+      </a>
+
+      <div class="hero-copy">
+        <span class="eyebrow">البوابة الإلكترونية الجامسية</span>
+        <h1>مساحتك الأكاديمية،<br><em>بين يديك.</em></h1>
+        <p>تابع دراستك، سجّل مساقّاتك، وتواصل مع مجتمعك الجامعي في مكان واحد آمن ومنظم.</p>
+      </div>
+
+      <div class="campus-panorama" aria-label="صور جامعة المعقل الأهلية">
+        <img src="assets/university-1.jpeg" alt="الجامعة - اليسار">
+        <img src="assets/university-2.jpeg" alt="الجامعة - الوسط">
+        <img src="assets/university-3.jpeg" alt="الجامعة - اليمين">
+      </div>
+
+      <div class="brand-footer">
+        <span>جامعة أهلية في البصرة</span>
+        <span class="footer-line"></span>
+        <span>العراق</span>
+      </div>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-header">
+        <button class="help-button" type="button" id="helpButton">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.7 9a2.4 2.4 0 1 1 3.1 2.3c-.8.3-.8 1.2-.8 1.7"/><path d="M12 16.5h.01"/></svg>
+          المساعدة
+        </button>
+      </div>
+
+      <form class="login-card" id="loginForm" novalidate>
+        <div class="form-heading">
+          <p>مرحباً بك مجدداً</p>
+          <h2>تسجيل الدخول</h2>
+        </div>
+
+        <div class="role-switch" role="tablist" aria-label="نوع المستخدم">
+          <button class="role active" type="button" role="tab" aria-selected="true">طالب</button>
+          <button class="role" type="button" role="tab" aria-selected="false">هيئة تدريسية</button>
+          <button class="role" type="button" role="tab" aria-selected="false">موظف</button>
+        </div>
+
+        <div class="field-group">
+          <label for="username">اسم المستخدم أو الرقم الجامعي</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5.8 19c.6-3.4 2.7-5.1 6.2-5.1s5.6 1.7 6.2 5.1"/></svg>
+            <input id="username" name="username" type="text" autocomplete="username" placeholder="مثال: 202400123" required>
+          </div>
+          <small class="error" id="usernameError"></small>
+        </div>
+
+        <div class="field-group">
+          <div class="label-row">
+            <label for="password">كلمة المرور</label>
+            <a href="#" id="forgotPassword">نسيت كلمة المرور؟</a>
+          </div>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="أدخل كلمة المرور" required>
+            <button class="password-toggle" type="button" id="passwordToggle" aria-label="إظهار كلمة المرور">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-5 9-5 9 5 9 5-3.5 5-9 5-9-5-9-5z"/><circle cx="12" cy="12" r="2.5"/></svg>
+            </button>
+          </div>
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <label class="remember">
+          <input type="checkbox" id="remember">
+          <span class="checkmark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.2l2.3 2.3 5.2-5"/></svg></span>
+          تذكرني على هذا الجهاز
+        </label>
+
+        <button class="submit-button" type="submit"><span>دخول إلى البوابة</span></button>
+
+        <p class="security-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.7-2.8 8.1-7 10-4.2-1.9-7-5.3-7-10V6l7-3z"/><path d="M9.5 12l1.7 1.7 3.7-4"/></svg>
+          اتصال آمن ومشفّر
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <section class="dashboard" id="dashboard" aria-hidden="true">
+    <aside class="sidebar">
+      <a class="dash-brand" href="#" aria-label="الرئيسية">
+        <span class="dash-mark">مـع</span>
+        <span><strong>جامعة المعقل الأهلية</strong><small>بوابة الطالب</small></span>
+      </a>
+
+      <nav class="side-nav" aria-label="القائمة الرئيسية">
+        <button class="nav-item active" data-page="home"><span>⌂</span>الرئيسية</button>
+        <button class="nav-item" data-page="schedule"><span>▦</span>جدولي الدراسي</button>
+        <button class="nav-item" data-page="colleges"><span>♜</span>الكليات</button>
+        <button class="nav-item" data-page="services"><span>◇</span>الخدمات الإلكترونية</button>
+      </nav>
+
+      <button class="logout-button" id="logoutButton"><span>↪</span>تسجيل الخروج</button>
+    </aside>
+
+    <div class="dashboard-main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="فتح القائمة">☰</button>
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="ابحث في البوابة..." aria-label="البحث">
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" id="notificationButton" aria-label="الإشعارات">♢<i></i></button>
+          <button class="profile-button" id="profileButton" type="button">
+            <span class="avatar"><img id="profileImage" src="assets/profile.jpeg" alt="رضا"><span id="profileInitial" hidden>رض</span></span>
+            <span><strong>رضا</strong><small>طالب جامعي</small></span>
+          </button>
+          <input id="profileUpload" type="file" accept="image/*" hidden>
+        </div>
+      </header>
+
+      <div class="dashboard-content">
+        <section class="page active" id="page-home">
+          <div class="welcome-row">
+            <div class="welcome-profile">
+              <img src="assets/profile.jpeg" alt="رضا" class="welcome-avatar">
+              <p class="section-kicker">الأحد، 14 كانون الأول 2026</p>
+              <h1>صباح الخير، رضا</h1>
+              <p>أهلاً بك في بوابتك الأكاديمية.</p>
+            </div>
+          </div>
+
+          <div class="content-grid">
+            <article class="panel schedule-panel">
+              <div class="panel-heading">
+                <div><span class="panel-kicker">اليوم</span><h2>جدول المحاضرات</h2></div>
+                <div>
+                  <button class="text-button" type="button" id="editLecturesButton">تعديل المحاضرات</button>
+                  <button class="text-button" data-open-page="schedule">عرض الجدول</button>
+                </div>
+              </div>
+              <div class="lecture-list" id="homeLectureList">
+                <div class="lecture">
+                  <time>08:30</time><div class="lecture-line"></div>
+                  <div><strong>هندسة البرمجيات</strong><small>قاعة C-12 · د. علي حسن</small></div>
+                  <span class="status current">قادمة</span>
+                </div>
+                <div class="lecture">
+                  <time>10:30</time><div class="lecture-line"></div>
+                  <div><strong>قواعد البيانات</strong><small>مختبر الحاسوب 3 · م. نور عباس</small></div>
+                  <span class="status">لاحقاً</span>
+                </div>
+                <div class="lecture">
+                  <time>12:30</time><div class="lecture-line"></div>
+                  <div><strong>الشبكات والاتصالات</strong><small>قاعة B-08 · د. سارة خالد</small></div>
+                  <span class="status">لاحقاً</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="content-grid lower-grid">
+            <article class="panel university-gallery-panel">
+              <div class="panel-heading"><div><span class="panel-kicker">الحرم الجامعي</span><h2>جامعة المعقل الأهلية</h2></div></div>
+              <div class="university-gallery">
+                <button class="gallery-item" type="button" data-full="assets/university-1.jpeg" aria-label="عرض الصورة الأولى للجامعة"><img src="assets/university-1.jpeg" alt="واجهة جامعة المعقل الأهلية"></button>
+                <button class="gallery-item" type="button" data-full="assets/university-2.jpeg" aria-label="عرض الصورة الثانية للجامعة"><img src="assets/university-2.jpeg" alt="أقسام جامعة المعقل الأهلية"></button>
+                <button class="gallery-item" type="button" data-full="assets/university-3.jpeg" aria-label="عرض الصورة الثالثة للجامعة"><img src="assets/university-3.jpeg" alt="الحرم الأكاديمي لجامعة المعقل"></button>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="page" id="page-schedule">
+          <div class="page-heading">
+            <div><span>الحضور اليومي</span><h1>جدولي الدراسي</h1></div>
+            <button class="official-link" type="button" id="addScheduleButton">+ إضافة محاضرة</button>
+          </div>
+          <div class="simple-grid">
+            <article class="panel full">
+              <h2>محاضرات الأسبوع</h2>
+              <div class="week-list" id="weekList"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="page" id="page-colleges">
+          <div class="page-heading"><div><span>ثماني كليات أكاديمية</span><h1>كليات جامعة المعقل</h1></div></div>
+          <div class="college-grid" id="collegeGrid"></div>
+        </section>
+
+        <section class="page" id="page-services">
+          <div class="page-heading"><div><span>خدمات الجامعة الرقمية</span><h1>الخدمات الإلكترونية</h1></div></div>
+          <div class="service-grid" id="serviceGrid"></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <div class="image-modal" id="imageModal" aria-hidden="true">
+    <button type="button" id="closeImageModal" aria-label="إغلاق الصورة">×</button>
+    <img id="modalImage" src="" alt="صورة جامعة المعقل الأهلية">
+  </div>
+
+  <button class="ai-chat-launcher ai-hidden" id="aiChatLauncher" type="button" aria-label="فتح الدردشة مع الذكاء الاصطناعي" aria-expanded="false">
+    <span class="launcher-mark">AI</span>
+  </button>
+
+  <section class="ai-chat-window" id="aiChatWindow" aria-label="دردشة الذكاء الاصطناعي" aria-hidden="true">
+    <header class="ai-chat-header">
+      <div class="ai-chat-title">
+        <span class="ai-avatar">AI</span>
+        <div>
+          <strong>مساعد جامعة المعقل</strong>
+          <small><i></i> متصل الآن</small>
+        </div>
+      </div>
+      <button class="ai-chat-close" id="aiChatClose" type="button" aria-label="إغلاق المحادثة">×</button>
+    </header>
+    <div class="ai-chat-messages" id="aiChatMessages" aria-live="polite"></div>
+    <div class="ai-chat-suggestions" id="aiChatSuggestions">
+      <button type="button" data-prompt="اعطني ملخص جدول اليوم">جدول اليوم</button>
+      <button type="button" data-prompt="كيف يمكنني تعديل المحاضرات؟">تعديل الجدول</button>
+      <button type="button" data-prompt="ما كليات الجامعة؟">الكليات</button>
+    </div>
+    <form class="ai-chat-form" id="aiChatForm">
+      <input id="aiChatInput" type="text" placeholder="اسأل المساعد الجامعي..." autocomplete="off" aria-label="رسالة الدردشة">
+      <button type="submit" aria-label="إرسال الرسالة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg>
+      </button>
+    </form>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-icon">i</span><span id="toastMessage"></span></div>
+  <script src="script.js"></script>
+</body>
+</html>
